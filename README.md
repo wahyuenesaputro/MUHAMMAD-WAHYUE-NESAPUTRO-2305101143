@@ -3,10 +3,7 @@
 ## Identitas Mahasiswa
 - Nama: MUHAMMAD WAHYUE NESAPUTRO
 - NIM: 2305101143
-- Kelas: 6A
-- Program Studi: Teknik Informatika
-- Mata Kuliah: Mobile Programming
-- Tahun Akademik: 2025/2026
+- Kelas: 7B
 
 ## Deskripsi
 Repository ini berisi source code Praktikum, penyelesaian Tugas (Modul 1 sampai Modul 7), dokumentasi, dan screenshot hasil praktikum Mobile Programming selama satu semester.
